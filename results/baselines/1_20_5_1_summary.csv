@@ -1,0 +1,4 @@
+method,jobs,machines,sequencing_seconds,sequencing_and_decode_seconds,makespan,total_tardiness,tardy_jobs,maximum_lateness,instance
+FCFS,20,5,9.57996235229075e-07,4.387499939184636e-05,1587,8871,16,1080,1_20_5_1.txt
+SPT,20,5,7.541995728388429e-06,6.004200258757919e-05,1548,6540,17,908,1_20_5_1.txt
+EDD,20,5,4.582994733937085e-06,4.516600165516138e-05,1546,7157,18,729,1_20_5_1.txt

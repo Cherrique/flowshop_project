@@ -1,0 +1,452 @@
+[
+  {
+    "instance": "1_20_5_1.txt",
+    "jobs": 20,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "2_20_5_2.txt",
+    "jobs": 20,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "3_20_5_3.txt",
+    "jobs": 20,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "4_20_5_4.txt",
+    "jobs": 20,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "5_20_5_5.txt",
+    "jobs": 20,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "6_20_10_1.txt",
+    "jobs": 20,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "7_20_10_2.txt",
+    "jobs": 20,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "8_20_10_3.txt",
+    "jobs": 20,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "9_20_10_4.txt",
+    "jobs": 20,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "10_20_10_5.txt",
+    "jobs": 20,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "11_20_20_1.txt",
+    "jobs": 20,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "12_20_20_2.txt",
+    "jobs": 20,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "13_20_20_3.txt",
+    "jobs": 20,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "14_20_20_4.txt",
+    "jobs": 20,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "15_20_20_5.txt",
+    "jobs": 20,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "16_40_5_1.txt",
+    "jobs": 40,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "17_40_5_2.txt",
+    "jobs": 40,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "18_40_5_3.txt",
+    "jobs": 40,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "19_40_5_4.txt",
+    "jobs": 40,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "20_40_5_5.txt",
+    "jobs": 40,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "21_40_10_1.txt",
+    "jobs": 40,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "22_40_10_2.txt",
+    "jobs": 40,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "23_40_10_3.txt",
+    "jobs": 40,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "24_40_10_4.txt",
+    "jobs": 40,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "25_40_10_5.txt",
+    "jobs": 40,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "26_40_20_1.txt",
+    "jobs": 40,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "27_40_20_2.txt",
+    "jobs": 40,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "28_40_20_3.txt",
+    "jobs": 40,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "29_40_20_4.txt",
+    "jobs": 40,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "30_40_20_5.txt",
+    "jobs": 40,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "31_60_5_1.txt",
+    "jobs": 60,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "32_60_5_2.txt",
+    "jobs": 60,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "33_60_5_3.txt",
+    "jobs": 60,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "34_60_5_4.txt",
+    "jobs": 60,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "35_60_5_5.txt",
+    "jobs": 60,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "36_60_10_1.txt",
+    "jobs": 60,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "37_60_10_2.txt",
+    "jobs": 60,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "38_60_10_3.txt",
+    "jobs": 60,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "39_60_10_4.txt",
+    "jobs": 60,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "40_60_10_5.txt",
+    "jobs": 60,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "41_60_20_1.txt",
+    "jobs": 60,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "42_60_20_2.txt",
+    "jobs": 60,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "43_60_20_3.txt",
+    "jobs": 60,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "44_60_20_4.txt",
+    "jobs": 60,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "45_60_20_5.txt",
+    "jobs": 60,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "46_80_5_1.txt",
+    "jobs": 80,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "47_80_5_2.txt",
+    "jobs": 80,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "48_80_5_3.txt",
+    "jobs": 80,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "49_80_5_4.txt",
+    "jobs": 80,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "50_80_5_5.txt",
+    "jobs": 80,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "51_80_10_1.txt",
+    "jobs": 80,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "52_80_10_2.txt",
+    "jobs": 80,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "53_80_10_3.txt",
+    "jobs": 80,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "54_80_10_4.txt",
+    "jobs": 80,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "55_80_10_5.txt",
+    "jobs": 80,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "56_80_20_1.txt",
+    "jobs": 80,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "57_80_20_2.txt",
+    "jobs": 80,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "58_80_20_3.txt",
+    "jobs": 80,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "59_80_20_4.txt",
+    "jobs": 80,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "60_80_20_5.txt",
+    "jobs": 80,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "61_100_5_1.txt",
+    "jobs": 100,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "62_100_5_2.txt",
+    "jobs": 100,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "63_100_5_3.txt",
+    "jobs": 100,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "64_100_5_4.txt",
+    "jobs": 100,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "65_100_5_5.txt",
+    "jobs": 100,
+    "machines": 5,
+    "has_due_dates": true
+  },
+  {
+    "instance": "66_100_10_1.txt",
+    "jobs": 100,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "67_100_10_2.txt",
+    "jobs": 100,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "68_100_10_3.txt",
+    "jobs": 100,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "69_100_10_4.txt",
+    "jobs": 100,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "70_100_10_5.txt",
+    "jobs": 100,
+    "machines": 10,
+    "has_due_dates": true
+  },
+  {
+    "instance": "71_100_20_1.txt",
+    "jobs": 100,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "72_100_20_2.txt",
+    "jobs": 100,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "73_100_20_3.txt",
+    "jobs": 100,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "74_100_20_4.txt",
+    "jobs": 100,
+    "machines": 20,
+    "has_due_dates": true
+  },
+  {
+    "instance": "75_100_20_5.txt",
+    "jobs": 100,
+    "machines": 20,
+    "has_due_dates": true
+  }
+]

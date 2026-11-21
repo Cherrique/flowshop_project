@@ -1,0 +1,114 @@
+[
+  {
+    "jobs": 3,
+    "machines": 2,
+    "objective": "makespan",
+    "exhaustive_optimum": 10,
+    "passed": true
+  },
+  {
+    "jobs": 3,
+    "machines": 2,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 0,
+    "passed": true
+  },
+  {
+    "jobs": 1,
+    "machines": 1,
+    "objective": "makespan",
+    "exhaustive_optimum": 7,
+    "passed": true
+  },
+  {
+    "jobs": 1,
+    "machines": 1,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 3,
+    "passed": true
+  },
+  {
+    "jobs": 1,
+    "machines": 3,
+    "objective": "makespan",
+    "exhaustive_optimum": 6,
+    "passed": true
+  },
+  {
+    "jobs": 1,
+    "machines": 3,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 0,
+    "passed": true
+  },
+  {
+    "jobs": 3,
+    "machines": 1,
+    "objective": "makespan",
+    "exhaustive_optimum": 7,
+    "passed": true
+  },
+  {
+    "jobs": 3,
+    "machines": 1,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 5,
+    "passed": true
+  },
+  {
+    "jobs": 3,
+    "machines": 2,
+    "objective": "makespan",
+    "exhaustive_optimum": 8,
+    "passed": true
+  },
+  {
+    "jobs": 3,
+    "machines": 2,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 0,
+    "passed": true
+  },
+  {
+    "jobs": 4,
+    "machines": 3,
+    "objective": "makespan",
+    "exhaustive_optimum": 54,
+    "passed": true
+  },
+  {
+    "jobs": 4,
+    "machines": 3,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 0,
+    "passed": true
+  },
+  {
+    "jobs": 5,
+    "machines": 3,
+    "objective": "makespan",
+    "exhaustive_optimum": 73,
+    "passed": true
+  },
+  {
+    "jobs": 5,
+    "machines": 3,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 5,
+    "passed": true
+  },
+  {
+    "jobs": 6,
+    "machines": 4,
+    "objective": "makespan",
+    "exhaustive_optimum": 103,
+    "passed": true
+  },
+  {
+    "jobs": 6,
+    "machines": 4,
+    "objective": "total_tardiness",
+    "exhaustive_optimum": 16,
+    "passed": true
+  }
+]
