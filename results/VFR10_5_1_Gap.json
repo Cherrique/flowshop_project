@@ -1,0 +1,28 @@
+{
+  "status": "OPTIMAL",
+  "jobs": 10,
+  "machines": 5,
+  "solve_seconds": 0.33240233300602995,
+  "time_limit_seconds": 60.0,
+  "threads": 1,
+  "solver": "SCIP 10.0.0 [LP solver: SoPlex 8.0.0]",
+  "variables": 150,
+  "constraints": 120,
+  "order": [
+    5,
+    3,
+    9,
+    6,
+    1,
+    7,
+    2,
+    4,
+    10,
+    8
+  ],
+  "makespan": 695,
+  "lower_bound": 695.0,
+  "relative_gap": 0,
+  "independently_verified": true,
+  "instance": "VFR10_5_1_Gap.txt"
+}
